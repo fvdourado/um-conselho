@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Um Conselho – Frases de otimismo, liderança, motivação e esperança</title>
-<meta name="claude:search" content="Um Conselho é um gerador de frases motivacionais em português: a cada clique no botão Um conselho! aparece uma frase de otimismo, liderança, motivação, esperança, clássicas do mundo, filmes, animes, músicas ou psicologia, com o autor, sobre um fundo em degradê que muda de cor. Dá para filtrar por categoria, sortear uma frase aleatória de qualquer categoria, copiar a frase e enviá-la pelo WhatsApp. Parecido com um mural ou cartão de citações inspiradoras.">
+<meta name="claude:search" content="Um Conselho é um gerador de frases motivacionais em português: a cada clique no botão Um conselho! aparece uma frase de otimismo, liderança, motivação, esperança, clássicas do mundo, filmes (inclusive brasileiros), animes, músicas ou psicologia, com o autor, sobre um fundo em degradê que muda de cor. Dá para filtrar por categoria, sortear uma frase aleatória de qualquer categoria, copiar a frase e enviá-la pelo WhatsApp. Parecido com um mural ou cartão de citações inspiradoras.">
 <link rel="canonical" href="https://fvdourado.github.io/um-conselho/">
 <meta property="og:url" content="https://fvdourado.github.io/um-conselho/">
 <meta name="google-site-verification" content="sNJSAru1zJtOPToL_dZQ49cvxJ-D9BWmf2oQq0L5nno">
-<meta name="description" content="Um Conselho: 477 frases de otimismo, liderança, motivação, esperança, psicologia, músicas, filmes e animes para dar um up no seu dia.">
+<meta name="description" content="Um Conselho: 493 frases de otimismo, liderança, motivação, esperança, psicologia, músicas, filmes, cinema brasileiro e animes para dar um up no seu dia.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0f2027">
 <meta property="og:type" content="website">
@@ -463,6 +463,24 @@ animes: [
 ["Quando você conhece alguém, nunca o esquece de verdade. Só leva um tempo para lembrar.","Zeniba, A Viagem de Chihiro"],
 ["Olhe com olhos livres de ódio.","Ashitaka, Princesa Mononoke"]
 ],
+filmesbr: [
+["Não sei, só sei que foi assim.","Chicó, O Auto da Compadecida (2000)"],
+["Valha-me Nossa Senhora, Mãe de Deus de Nazaré!","João Grilo, O Auto da Compadecida (2000)"],
+["Cumpriu sua sentença. Encontrou-se com o único mal irremediável, aquilo que é a marca do nosso estranho destino sobre a terra: tudo o que é vivo morre.","João Grilo, O Auto da Compadecida (2000)"],
+["Missão dada, parceiro, é missão cumprida.","Capitão Nascimento, Tropa de Elite (2007)"],
+["Pede pra sair!","Capitão Nascimento, Tropa de Elite (2007)"],
+["O senhor é um fanfarrão!","Capitão Nascimento, Tropa de Elite (2007)"],
+["Bota na conta do Papa.","Capitão Nascimento, Tropa de Elite (2007)"],
+["O sistema é muito maior do que eu pensava.","Coronel Nascimento, Tropa de Elite 2 (2010)"],
+["Se correr o bicho pega, se ficar o bicho come.","Buscapé, Cidade de Deus (2002)"],
+["Tenho saudade do meu pai. Tenho saudade de tudo.","Dora, Central do Brasil (1998)"],
+["O gato bebe leite, o rato come queijo, e eu sou palhaço.","Benjamim, O Palhaço (2011)"],
+["Eu faço o povo rir, mas quem é que vai me fazer rir?","Benjamim, O Palhaço (2011)"],
+["A graça não é saber o que acontece, é saber como acontece.","Lisbela, Lisbela e o Prisioneiro (2003)"],
+["O sertão vai virar mar, e o mar vai virar sertão.","Deus e o Diabo na Terra do Sol (1964)"],
+["Se for, vá na paz.","Placa da cidade, Bacurau (2019)"],
+["Sorriam!","Eunice Paiva, Ainda Estou Aqui (2024)"]
+],
 musicas: [
 ["Ando devagar porque já tive pressa, e levo esse sorriso porque já chorei demais.","Almir Sater e Renato Teixeira, “Tocando em Frente”"],
 ["É preciso amor pra poder pulsar, é preciso paz pra poder sorrir, é preciso a chuva para florir.","Almir Sater e Renato Teixeira, “Tocando em Frente”"],
@@ -576,7 +594,7 @@ psicologia: [
 ["Está tudo bem não estar bem.","Autor desconhecido"]
 ]};
 
-const NOMES = {todas:"Todas",otimismo:"Otimismo",lideranca:"Liderança",motivacao:"Motivação",esperanca:"Esperança",mundo:"Clássicas do mundo",filmes:"Filmes",animes:"Animes",musicas:"Músicas",psicologia:"Psicologia"};
+const NOMES = {todas:"Todas",otimismo:"Otimismo",lideranca:"Liderança",motivacao:"Motivação",esperanca:"Esperança",mundo:"Clássicas do mundo",filmes:"Filmes",filmesbr:"Filmes brasileiros",animes:"Animes",musicas:"Músicas",psicologia:"Psicologia"};
 
 const CORES = [
 "linear-gradient(120deg,#41295a,#2f0743)","linear-gradient(120deg,#0f2027,#203a43,#2c5364)",
@@ -602,7 +620,7 @@ try { const s = localStorage.getItem('memotive-cat'); if (s && NOMES[s]) cat = s
 
 nav.innerHTML = Object.keys(NOMES).map(k =>
   `<button data-c="${k}" aria-pressed="${k===cat}">${NOMES[k]} <span style="opacity:.6">${k==='todas'?todas.length:F[k].length}</span></button>`).join('');
-$('total').textContent = `${todas.length} frases: otimismo, liderança, motivação, esperança, clássicas do mundo, filmes, animes, músicas e psicologia`;
+$('total').textContent = `${todas.length} frases: otimismo, liderança, motivação, esperança, clássicas do mundo, filmes, filmes brasileiros, animes, músicas e psicologia`;
 
 const lista = () => cat === 'todas' ? todas : todas.filter(q => q.c === cat);
 
